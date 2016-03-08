@@ -1,4 +1,8 @@
-### simple RESTful API
+Table of Contents
+=================
+* [Simple RESTful API](#simple-restful-api)
+
+### Simple RESTful API
 create `/user` API
 + create a User.js model in folder `./api/models`
 ```javascript
