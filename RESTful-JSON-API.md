@@ -1,6 +1,10 @@
 Table of Contents
 =================
 * [Simple RESTful API](#simple-restful-api)
+** [Overridden RESTful API](#overridden-restful-api)
+** [Protected RESTful API](#protected-restful-api)
+** [Extended RESTful API](#extended-restful-api)
+** [Disabled RESTful API](#disabled-restful-api)
 
 ### Simple RESTful API
 create `/user` API
